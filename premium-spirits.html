@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Premium Spirits | Route 66 Market — Helendale, CA</title>
+<meta name="description" content="A curated look at Route 66 Market's premium spirits selection — rare and top-shelf bourbon, tequila and cognac, with the story behind every bottle. Helendale, CA." />
+<meta name="theme-color" content="#1b1815" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="css/styles.css" />
+<link rel="stylesheet" href="css/spirits.css" />
+
+<meta property="og:title" content="Premium Spirits — Route 66 Market" />
+<meta property="og:description" content="A curated look at Route 66 Market's premium bourbon, tequila and cognac selection." />
+<meta property="og:image" content="assets/img/liquor-1600.jpg" />
+<meta property="og:type" content="website" />
+</head>
+<body>
+
+<a class="skip-link" href="#main" style="position:absolute;left:-9999px;">Skip to content</a>
+
+<header class="site-header is-scrolled" id="siteHeader">
+  <div class="container header-inner">
+    <a href="index.html#top" class="brand">
+      <span class="brand-num">Tripco</span>
+      <span>Fuels<small>Helendale, California</small></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html#about">About</a>
+      <a href="index.html#carry">What We Carry</a>
+      <a href="premium-spirits.html">Premium Spirits</a>
+      <a href="index.html#gallery">Gallery</a>
+      <a href="index.html#mixbags">Mix Bags</a>
+      <a href="index.html#location">Location</a>
+      <div class="mobile-nav-cta">
+        <a href="https://www.google.com/maps/dir/?api=1&destination=26426+National+Trails+Hwy%2C+Helendale%2C+CA+92342" target="_blank" rel="noopener" class="btn btn-primary">Get Directions</a>
+        <a href="tel:+17609522424" class="btn btn-dark">Call (760) 952-2424</a>
+      </div>
+    </nav>
+
+    <div class="header-cta">
+      <a href="tel:+17609522424" class="header-phone">(760) 952-2424</a>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=26426+National+Trails+Hwy%2C+Helendale%2C+CA+92342" target="_blank" rel="noopener" class="btn btn-primary btn-sm header-directions">Get Directions</a>
+      <a href="tel:+17609522424" class="header-call-icon" aria-label="Call (760) 952-2424">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v2a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 1H6a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L7 8.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2.1z"/></svg>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ SPIRITS HERO ============ -->
+  <section class="spirits-hero">
+    <div class="spirits-hero-media">
+      <img src="assets/img/liquor-1600.jpg" width="1600" height="1200" alt="Behind the counter at Route 66 Market, lined with premium spirits" fetchpriority="high" />
+    </div>
+    <div class="container spirits-hero-content">
+      <span class="spirits-hero-badge">Route 66 Market</span>
+      <h1>Premium Spirits</h1>
+      <p class="spirits-hero-tagline">A curated look at some of the standout bottles behind our counter — rare bourbon, top-shelf tequila, and fine cognac, each with a story worth knowing.</p>
+    </div>
+  </section>
+
+  <nav class="category-nav" aria-label="Premium Spirits categories">
+    <div class="category-nav-inner">
+      <a href="#behind-counter">Behind The Counter</a>
+      <a href="#bourbon">Whiskey &amp; Bourbon</a>
+      <a href="#tequila">Premium Tequila</a>
+      <a href="#cognac">Cognac</a>
+    </div>
+  </nav>
+
+  <!-- ============ BEHIND THE COUNTER ============ -->
+  <section class="behind-counter" id="behind-counter">
+    <div class="container">
+      <div class="section-head center reveal">
+        <p class="eyebrow" style="justify-content:center;">Behind The Counter</p>
+        <h2>Standouts From Our Selection</h2>
+        <p>A curated look at some of the most sought-after, hard-to-find, and genuinely noteworthy bottles we carry — not our whole inventory, just the ones worth stopping for.</p>
+      </div>
+      <div class="bottle-grid featured-grid" id="behindCounterGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ WHISKEY & BOURBON ============ -->
+  <section class="spirits-category" id="bourbon">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Whiskey &amp; Bourbon</p>
+        <h2>Kentucky Straight Bourbon</h2>
+        <p>From high-rye small batches to wheated classics, a deeper look at the bourbon on our shelves.</p>
+      </div>
+      <div class="bottle-grid" id="bourbonGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ PREMIUM TEQUILA ============ -->
+  <section class="spirits-category" id="tequila">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Premium Tequila</p>
+        <h2>Añejo &amp; Cristalino</h2>
+        <p>Extended barrel aging and craft production from two of tequila's best-known houses.</p>
+      </div>
+      <div class="bottle-grid" id="tequilaGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ COGNAC ============ -->
+  <section class="spirits-category" id="cognac">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Cognac</p>
+        <h2>X.O &amp; Fine Champagne</h2>
+        <p>Extra-old blends from three of Cognac, France's most storied houses.</p>
+      </div>
+      <div class="bottle-grid" id="cognacGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ CLOSING CTA ============ -->
+  <section class="spirits-cta">
+    <div class="container reveal">
+      <h2>Explore The Full Selection</h2>
+      <p>This is just a curated look — our shelves carry far more. Stop in to see the complete, current selection at Route 66 Market. Availability changes as bottles come and go.</p>
+      <div class="spirits-cta-actions">
+        <a href="https://www.google.com/maps/dir/?api=1&destination=26426+National+Trails+Hwy%2C+Helendale%2C+CA+92342" target="_blank" rel="noopener" class="btn btn-primary">Get Directions</a>
+        <a href="tel:+17609522424" class="btn btn-dark">Call (760) 952-2424</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html#top" class="brand">
+          <span class="brand-num">66</span>
+          <span>Route Market</span>
+        </a>
+        <p>A modern convenience market, liquor store and Tripco gas station on Historic Route 66 in Helendale, California.</p>
+      </div>
+
+      <div class="footer-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#carry">What We Carry</a></li>
+          <li><a href="premium-spirits.html">Premium Spirits</a></li>
+          <li><a href="index.html#gallery">Gallery</a></li>
+          <li><a href="index.html#mixbags">Mix Bags</a></li>
+          <li><a href="index.html#location">Location</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Visit Us</h5>
+        <ul>
+          <li><p>26426 National Trails Hwy<br />Helendale, CA 92342</p></li>
+          <li><a href="tel:+17609522424">(760) 952-2424</a></li>
+          <li><p>Open Daily · 5:00 AM – 1:00 AM</p></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> <strong>Route 66 Market</strong>. All rights reserved.</span>
+      <span>26426 National Trails Hwy, Helendale, CA 92342</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ BOTTLE DETAIL MODAL ============ -->
+<div class="bottle-modal" id="bottleModal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Bottle details">
+  <button class="bottle-modal-close" id="bottleModalClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <button class="bottle-modal-nav bottle-modal-prev" id="bottleModalPrev" aria-label="Previous bottle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button>
+  <button class="bottle-modal-nav bottle-modal-next" id="bottleModalNext" aria-label="Next bottle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button>
+
+  <div class="bottle-modal-panel">
+    <div class="bottle-modal-media">
+      <img id="bottleModalImg" src="" alt="" />
+    </div>
+    <div class="bottle-modal-body">
+      <div class="bottle-modal-tags" id="bottleModalTags"></div>
+      <h2 id="bottleModalTitle"></h2>
+      <p class="bottle-modal-brand" id="bottleModalBrand"></p>
+      <div class="bottle-modal-history" id="bottleModalHistoryWrap">
+        <h4>History &amp; Story</h4>
+        <div id="bottleModalHistory"></div>
+      </div>
+      <div class="bottle-modal-footer">
+        <p class="bottle-modal-available">Available At Route 66 Market</p>
+        <p>Visit us to explore our current premium spirits selection. Inventory changes, so call ahead if you're looking for something specific.</p>
+        <div class="bottle-modal-actions">
+          <a href="https://www.google.com/maps/dir/?api=1&destination=26426+National+Trails+Hwy%2C+Helendale%2C+CA+92342" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Get Directions</a>
+          <a href="tel:+17609522424" class="btn btn-dark btn-sm">Call The Store</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/spirits-data.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/spirits.js" defer></script>
+</body>
+</html>
